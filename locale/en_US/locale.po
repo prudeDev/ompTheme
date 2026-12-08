@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-12-07T00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.publicTheme.name"
+msgstr "Public theme"
+
+msgid "plugins.themes.publicTheme.description"
+msgstr "Child of the default theme: authenticated ORCID, ROR, CRediT, funders, Crossmark, cited by, PlumX, Dimensions, JATS reader and metadata for search engines."
+
+msgid "plugins.themes.publicTheme.option.enabled"
+msgstr "Show"
+
+msgid "plugins.themes.publicTheme.option.showCrossmark"
+msgstr "Crossmark button"
+
+msgid "plugins.themes.publicTheme.option.showCitedBy"
+msgstr "Cited by (Crossref)"
+
+msgid "plugins.themes.publicTheme.option.showPlumx"
+msgstr "PlumX widget"
+
+msgid "plugins.themes.publicTheme.option.showDimensions"
+msgstr "Dimensions badge"
+
+msgid "plugins.themes.publicTheme.option.showJats"
+msgstr "Full text reader (JATS)"
+
+msgid "plugins.themes.publicTheme.api.unknownField"
+msgstr "Unknown field."
+
+msgid "plugins.themes.publicTheme.api.boolean"
+msgstr "Must be true or false."
+
+msgid "plugins.themes.publicTheme.authorIdentifiers"
+msgstr "Author identifiers"
+
+msgid "plugins.themes.publicTheme.pages"
+msgstr "Pages {$pages}"
+
+msgid "plugins.themes.publicTheme.opensNewWindow"
+msgstr "(opens in a new window)"
+
+msgid "plugins.themes.publicTheme.coverOf"
+msgstr "Cover of {$title}"
+
+msgid "plugins.themes.publicTheme.rorOf"
+msgstr "ROR record of {$affiliation}"
+
+msgid "plugins.themes.publicTheme.orcidAuthenticated"
+msgstr "Authenticated ORCID:"
+
+msgid "plugins.themes.publicTheme.jats.heading"
+msgstr "Full text"
+
+msgid "plugins.themes.publicTheme.jats.read"
+msgstr "Read online"
+
+msgid "plugins.themes.publicTheme.jats.unreadable"
+msgstr "The full text could not be displayed."
+
+msgid "plugins.themes.publicTheme.jats.back"
+msgstr "Back to the book"
+
+msgid "plugins.themes.publicTheme.funders"
+msgstr "Funding"
+
+msgid "plugins.themes.publicTheme.awards"
+msgstr "award"
+
+msgid "plugins.themes.publicTheme.contributions"
+msgstr "Contributions"
+
+msgid "plugins.themes.publicTheme.creditTaxonomy"
+msgstr "Roles according to the CRediT taxonomy"
+
+msgid "plugins.themes.publicTheme.citedBy"
+msgstr "Cited by ({$count})"
+
+msgid "plugins.themes.publicTheme.citedBySource"
+msgstr "Source: Crossref Cited-by."
+
+msgid "plugins.themes.publicTheme.metrics"
+msgstr "Metrics and updates"
+
+msgid "plugins.themes.publicTheme.crossmark"
+msgstr "Check for updates with Crossmark"
+
+msgid "plugins.themes.publicTheme.plumx"
+msgstr "PlumX metrics"
+
+msgid "plugins.themes.publicTheme.credit.conceptualization"
+msgstr "Conceptualization"
+
+msgid "plugins.themes.publicTheme.credit.data-curation"
+msgstr "Data curation"
+
+msgid "plugins.themes.publicTheme.credit.formal-analysis"
+msgstr "Formal analysis"
+
+msgid "plugins.themes.publicTheme.credit.funding-acquisition"
+msgstr "Funding acquisition"
+
+msgid "plugins.themes.publicTheme.credit.investigation"
+msgstr "Investigation"
+
+msgid "plugins.themes.publicTheme.credit.methodology"
+msgstr "Methodology"
+
+msgid "plugins.themes.publicTheme.credit.project-administration"
+msgstr "Project administration"
+
+msgid "plugins.themes.publicTheme.credit.resources"
+msgstr "Resources"
+
+msgid "plugins.themes.publicTheme.credit.software"
+msgstr "Software"
+
+msgid "plugins.themes.publicTheme.credit.supervision"
+msgstr "Supervision"
+
+msgid "plugins.themes.publicTheme.credit.validation"
+msgstr "Validation"
+
+msgid "plugins.themes.publicTheme.credit.visualization"
+msgstr "Visualization"
+
+msgid "plugins.themes.publicTheme.credit.writing-original-draft"
+msgstr "Writing – original draft"
+
+msgid "plugins.themes.publicTheme.credit.writing-review-editing"
+msgstr "Writing – review & editing"

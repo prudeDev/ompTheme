@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE version SYSTEM "../../../lib/pkp/dtd/pluginVersion.dtd">
+
+<!--
+  * plugins/themes/publicTheme/version.xml
+  *
+  * Copyright (c) 2026 VLIM
+  * Author: David Prudencio
+  * Distributed under the GNU GPL v3. See <https://www.gnu.org/licenses/>.
+  *
+  * Plugin version information.
+  -->
+<version>
+	<application>publicTheme</application>
+	<type>plugins.themes</type>
+	<release>0.1.0.0</release>
+	<date>2026-12-08</date>
+	<lazy-load>0</lazy-load>
+	<class>PublicThemePlugin</class>
+</version>
