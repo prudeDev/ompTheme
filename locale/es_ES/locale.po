@@ -1,0 +1,141 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-12-07T00:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.publicTheme.name"
+msgstr "Tema público"
+
+msgid "plugins.themes.publicTheme.description"
+msgstr "Tema hijo del tema por defecto: ORCID autenticado, ROR, CRediT, financiadores, Crossmark, citado por, PlumX, Dimensions, visor JATS y metadatos para buscadores."
+
+msgid "plugins.themes.publicTheme.option.enabled"
+msgstr "Mostrar"
+
+msgid "plugins.themes.publicTheme.option.showCrossmark"
+msgstr "Botón Crossmark"
+
+msgid "plugins.themes.publicTheme.option.showCitedBy"
+msgstr "Citado por (Crossref)"
+
+msgid "plugins.themes.publicTheme.option.showPlumx"
+msgstr "Widget PlumX"
+
+msgid "plugins.themes.publicTheme.option.showDimensions"
+msgstr "Badge de Dimensions"
+
+msgid "plugins.themes.publicTheme.option.showJats"
+msgstr "Visor del texto completo (JATS)"
+
+msgid "plugins.themes.publicTheme.api.unknownField"
+msgstr "Campo no reconocido."
+
+msgid "plugins.themes.publicTheme.api.boolean"
+msgstr "Debe ser true o false."
+
+msgid "plugins.themes.publicTheme.authorIdentifiers"
+msgstr "Identificadores de los autores"
+
+msgid "plugins.themes.publicTheme.pages"
+msgstr "Páginas {$pages}"
+
+msgid "plugins.themes.publicTheme.opensNewWindow"
+msgstr "(se abre en una ventana nueva)"
+
+msgid "plugins.themes.publicTheme.coverOf"
+msgstr "Portada de {$title}"
+
+msgid "plugins.themes.publicTheme.rorOf"
+msgstr "Registro ROR de {$affiliation}"
+
+msgid "plugins.themes.publicTheme.orcidAuthenticated"
+msgstr "ORCID autenticado:"
+
+msgid "plugins.themes.publicTheme.jats.heading"
+msgstr "Texto completo"
+
+msgid "plugins.themes.publicTheme.jats.read"
+msgstr "Leer en línea"
+
+msgid "plugins.themes.publicTheme.jats.unreadable"
+msgstr "No fue posible mostrar el texto completo."
+
+msgid "plugins.themes.publicTheme.jats.back"
+msgstr "Volver al libro"
+
+msgid "plugins.themes.publicTheme.funders"
+msgstr "Financiamiento"
+
+msgid "plugins.themes.publicTheme.awards"
+msgstr "apoyo"
+
+msgid "plugins.themes.publicTheme.contributions"
+msgstr "Contribuciones"
+
+msgid "plugins.themes.publicTheme.creditTaxonomy"
+msgstr "Roles según la taxonomía CRediT"
+
+msgid "plugins.themes.publicTheme.citedBy"
+msgstr "Citado por ({$count})"
+
+msgid "plugins.themes.publicTheme.citedBySource"
+msgstr "Fuente: Crossref Cited-by."
+
+msgid "plugins.themes.publicTheme.metrics"
+msgstr "Métricas y actualizaciones"
+
+msgid "plugins.themes.publicTheme.crossmark"
+msgstr "Verificar actualizaciones con Crossmark"
+
+msgid "plugins.themes.publicTheme.plumx"
+msgstr "Métricas PlumX"
+
+msgid "plugins.themes.publicTheme.credit.conceptualization"
+msgstr "Conceptualización"
+
+msgid "plugins.themes.publicTheme.credit.data-curation"
+msgstr "Curación de datos"
+
+msgid "plugins.themes.publicTheme.credit.formal-analysis"
+msgstr "Análisis formal"
+
+msgid "plugins.themes.publicTheme.credit.funding-acquisition"
+msgstr "Adquisición de fondos"
+
+msgid "plugins.themes.publicTheme.credit.investigation"
+msgstr "Investigación"
+
+msgid "plugins.themes.publicTheme.credit.methodology"
+msgstr "Metodología"
+
+msgid "plugins.themes.publicTheme.credit.project-administration"
+msgstr "Administración del proyecto"
+
+msgid "plugins.themes.publicTheme.credit.resources"
+msgstr "Recursos"
+
+msgid "plugins.themes.publicTheme.credit.software"
+msgstr "Software"
+
+msgid "plugins.themes.publicTheme.credit.supervision"
+msgstr "Supervisión"
+
+msgid "plugins.themes.publicTheme.credit.validation"
+msgstr "Validación"
+
+msgid "plugins.themes.publicTheme.credit.visualization"
+msgstr "Visualización"
+
+msgid "plugins.themes.publicTheme.credit.writing-original-draft"
+msgstr "Redacción – borrador original"
+
+msgid "plugins.themes.publicTheme.credit.writing-review-editing"
+msgstr "Redacción – revisión y edición"

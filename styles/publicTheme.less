@@ -1,0 +1,190 @@
+/**
+ * @file plugins/themes/publicTheme/styles/publicTheme.less
+ *
+ * Copyright (c) 2026 VLIM
+ * Author: David Prudencio
+ * Distributed under the GNU GPL v3. See <https://www.gnu.org/licenses/>.
+ *
+ * Additions on top of the default theme: identifiers, sections, badges, the
+ * JATS reader, and accessibility fixes (visible focus, contrast, sizes).
+ */
+
+@pt-text: #1a1a1a;
+@pt-muted: #4d4d4d;      // 8.6:1 on white
+@pt-link: #0b5394;       // 7.6:1 on white
+@pt-orcid: #a6ce39;
+@pt-border: #d0d0d0;
+
+// Visible keyboard focus everywhere (WCAG 2.4.7)
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+	outline: 3px solid #ffbf47;
+	outline-offset: 2px;
+}
+
+// Skip link of the default theme must show when focused
+.pkp_navigation_primary_wrapper a.pkp_screen_reader:focus,
+a.pkp_screen_reader:focus {
+	position: static;
+	width: auto;
+	height: auto;
+	clip: auto;
+	padding: 0.5rem;
+	background: #fff;
+	color: @pt-link;
+}
+
+.obj_monograph_full {
+	a {
+		color: @pt-link;
+		text-decoration: underline;
+	}
+
+	// Authors and their identifiers
+	.pt_author {
+		margin-bottom: 0.75rem;
+	}
+	.pt_author_compact {
+		display: inline-block;
+		margin: 0 1rem 0.25rem 0;
+		.label { font-weight: normal; }
+	}
+	.pt_affiliation {
+		color: @pt-muted;
+	}
+	.pt_ror {
+		display: inline-block;
+		margin-left: 0.25rem;
+		padding: 0 0.3rem;
+		border: 1px solid @pt-border;
+		border-radius: 3px;
+		font-size: 0.75rem;
+		line-height: 1.4;
+		text-decoration: none;
+		color: @pt-text;
+	}
+	.pt_orcid {
+		font-size: 0.875rem;
+		word-break: break-all;
+		img {
+			vertical-align: middle;
+			margin-right: 0.25rem;
+		}
+	}
+	.pt_author_ids {
+		margin-top: 0.75rem;
+		summary {
+			cursor: pointer;
+			color: @pt-link;
+		}
+	}
+
+	.chapters .pages {
+		font-size: 0.875rem;
+		color: @pt-muted;
+	}
+
+	// Book sections
+	.pt_funders ul,
+	.pt_jats ul,
+	.pt_cited_by ul {
+		padding-left: 1.25rem;
+	}
+	.pt_cited_by li {
+		margin-bottom: 0.5rem;
+	}
+	.pt_contributions {
+		dt { font-weight: bold; }
+		dd { margin: 0 0 0.5rem 0; }
+	}
+	.pt_credit_note,
+	.pt_source {
+		font-size: 0.875rem;
+		color: @pt-muted;
+	}
+
+	// Badges keep their space so the page does not jump when they load
+	.pt_badges .sub_item {
+		min-height: 40px;
+		margin-bottom: 0.75rem;
+	}
+
+	// Cover never overflows
+	.cover img {
+		max-width: 100%;
+		height: auto;
+	}
+}
+
+// Narrow screens: one column, comfortable touch targets (WCAG 2.5.5)
+@media (max-width: 767px) {
+	.obj_monograph_full {
+		.row { display: block; }
+		.main_entry,
+		.entry_details {
+			width: 100%;
+			float: none;
+			margin: 0;
+			padding: 0;
+		}
+		.files a,
+		.pt_badges a {
+			display: inline-block;
+			min-height: 44px;
+			line-height: 44px;
+		}
+	}
+}
+
+// JATS reader
+.page_jats {
+	max-width: 48rem;
+	color: @pt-text;
+	line-height: 1.6;
+
+	h1 { font-size: 1.75rem; }
+	h2 { font-size: 1.4rem; margin-top: 2rem; }
+	h3 { font-size: 1.2rem; }
+	a { color: @pt-link; }
+
+	figure {
+		margin: 1.5rem 0;
+		img { max-width: 100%; height: auto; }
+	}
+	figcaption {
+		font-size: 0.9rem;
+		color: @pt-muted;
+		margin-bottom: 0.5rem;
+	}
+	.jats_table {
+		overflow-x: auto;
+	}
+	table {
+		border-collapse: collapse;
+		th, td {
+			border: 1px solid @pt-border;
+			padding: 0.3rem 0.5rem;
+			vertical-align: top;
+		}
+	}
+	pre {
+		overflow-x: auto;
+		white-space: pre-wrap;
+	}
+	.jats_references li {
+		margin-bottom: 0.5rem;
+		word-break: break-word;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}
