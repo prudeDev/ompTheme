@@ -239,9 +239,16 @@
 									{/if}
 								{/foreach}
 
-								{* Display any files that are assigned to this chapter *}
+								{* Remote PDF of the chapter, or the files assigned to it *}
 								{pluck_files assign="chapterFiles" files=$availableFiles by="chapter" value=$chapterId}
-								{if $chapterFiles|@count}
+								{if $chapter->getData('remoteUrl')}
+									<div class="files">
+										<a href="{$chapter->getData('remoteUrl')|escape}" target="_blank" rel="noopener" class="cmp_download_link">
+											PDF
+											<span class="pkp_screen_reader">{translate key="plugins.themes.publicTheme.opensNewWindow"}</span>
+										</a>
+									</div>
+								{elseif $chapterFiles|@count}
 									<div class="files">
 
 										{* Display chapter files sorted by publication format so that they are ordered
